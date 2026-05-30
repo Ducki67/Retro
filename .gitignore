@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+bun.lock
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Runtime data — keep the folder + base playlist config, ignore generated state
+data/*.json
+data/profiles/
+data/cloudstorage/
+!data/.gitkeep
+!data/playlists.32.11.json
+
+# Logs
+logs/
+*.log
+
+# Local test builds / scratch
+Mobile testing/
+festival_check.txt
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
