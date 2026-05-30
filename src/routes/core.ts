@@ -1,4 +1,4 @@
-import { Hono } from "hono";
+import { Context, Hono } from "hono";
 import { decodeJwt } from "jose";
 import { config } from "../config";
 import { readJsonAsset } from "../lib/assets";
@@ -97,7 +97,12 @@ coreRoutes.get("/fortnite/api/game/v2/world/info", (c) => c.json({
   currentTime: new Date().toISOString(),
   matchMakingWindowSize: 5
 }));
-coreRoutes.post("/fortnite/api/game/v2/tryPlayOnPlatform/account/:accountId", (c) => c.body(null, 204));
+
+coreRoutes.post('/fortnite/api/game/v2/tryPlayOnPlatform/account/:accountId', (c: Context) => {
+    c.header('Content-Type', 'text/plain');
+    return c.text('true', 200);
+});
+
 coreRoutes.get("/waitingroom/api/waitingroom", (c) => c.body(null, 204));
 coreRoutes.get("/fortnite/api/v2/versioncheck/:platform", (c) =>
   c.json({
