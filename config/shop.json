@@ -1,0 +1,190 @@
+{
+  "_comment": "Custom shop layer on top of responses/catalog/shopv3.json. Edit anything here, no code changes needed.",
+
+  "_bundleRotation": "Bundles get rotated daily (UTC-based, deterministic). bundleRotationCount controls how many bundles show per day from bundlePool.",
+  "bundleRotationCount": 2,
+  "bundlePool": [
+    {
+      "id": "bundle.retro_starter_pack",
+      "displayName": "Retro Starter Bundle",
+      "price": 500,
+      "items": [
+        { "templateId": "Currency:MtxPurchased", "quantity": 600 }
+      ]
+    },
+    {
+      "id": "bundle.ch1_og_pack",
+      "displayName": "Chapter 1 OG Pack",
+      "price": 2200,
+      "items": [
+        { "templateId": "AthenaCharacter:CID_017_Athena_Commando_M", "quantity": 1 },
+        { "templateId": "AthenaCharacter:CID_028_Athena_Commando_F", "quantity": 1 },
+        { "templateId": "AthenaPickaxe:Pickaxe_Lockjaw", "quantity": 1 },
+        { "templateId": "AthenaGlider:Glider_Warthog", "quantity": 1 },
+        { "templateId": "AthenaGlider:Glider_ID_001", "quantity": 1 }
+      ]
+    },
+    {
+      "id": "bundle.ch2_remix_pack",
+      "displayName": "Chapter 2 Remix Pack",
+      "price": 1800,
+      "items": [
+        { "templateId": "AthenaCharacter:CID_517_Athena_Commando_M_Spy", "quantity": 1 },
+        { "templateId": "AthenaCharacter:CID_516_Athena_Commando_F_RogueAgent", "quantity": 1 }
+      ]
+    },
+    {
+      "id": "bundle.dance_starter",
+      "displayName": "Dance Starter Pack",
+      "price": 500,
+      "items": [
+        { "templateId": "AthenaDance:EID_Floss", "quantity": 1 },
+        { "templateId": "AthenaDance:EID_TakeTheL", "quantity": 1 },
+        { "templateId": "AthenaDance:EID_Fresh", "quantity": 1 },
+        { "templateId": "AthenaDance:EID_Wiggle", "quantity": 1 }
+      ]
+    }
+  ],
+
+  "_alwaysShownBundles": "bundles[] always shows regardless of rotation. Use for permanent bundles like Ducki67's + FNCS set bundles.",
+  "bundles": [
+    {
+      "id": "bundle.ducki67_locker",
+      "displayName": "Ducki67's Locker Bundle",
+      "price": 2200,
+      "section": "Spotlight",
+      "items": [
+        { "templateId": "AthenaCharacter:CID_A_178_Athena_Commando_F_TieDyeFashion_C", "quantity": 1 },
+        { "templateId": "AthenaPickaxe:Pickaxe_SpookyNeonBlue", "quantity": 1 },
+        { "templateId": "AthenaItemWrap:Wrap_237_NeonPulse", "quantity": 1 },
+        { "templateId": "AthenaBackpack:BID_334_BannerMale", "quantity": 1 }
+      ]
+    },
+    {
+      "id": "bundle.fncs_pickaxes",
+      "displayName": "FNCS Pickaxe Bundle",
+      "price": 2400,
+      "section": "FNCS",
+      "items": [
+        { "templateId": "AthenaPickaxe:Pickaxe_FNCSChampion", "quantity": 1 },
+        { "templateId": "AthenaPickaxe:Pickaxe_FNCS_S32", "quantity": 1 },
+        { "templateId": "AthenaPickaxe:Pickaxe_ID_376_FNCS", "quantity": 1 },
+        { "templateId": "AthenaPickaxe:Pickaxe_ID_804_FNCSS20Male", "quantity": 1 },
+        { "templateId": "AthenaPickaxe:Pickaxe_RainFNCS", "quantity": 1 },
+        { "templateId": "AthenaPickaxe:Pickaxe_StarWandFNCS", "quantity": 1 }
+      ]
+    },
+    {
+      "id": "bundle.fncs_kuno",
+      "displayName": "Champion Kuno Set",
+      "price": 1800,
+      "section": "FNCS",
+      "items": [
+        { "templateId": "AthenaCharacter:Character_BandageNinjaFNCS", "quantity": 1 },
+        { "templateId": "AthenaBackpack:Backpack_FNCSShieldS36", "quantity": 1 }
+      ]
+    },
+    {
+      "id": "bundle.fncs_renegade",
+      "displayName": "FNCS Renegade Set",
+      "price": 1800,
+      "section": "FNCS",
+      "items": [
+        { "templateId": "AthenaCharacter:Character_HeadhunterStarFNCS", "quantity": 1 },
+        { "templateId": "AthenaPickaxe:Pickaxe_HeadhunterStarFNCS", "quantity": 1 }
+      ]
+    },
+    {
+      "id": "bundle.fncs_renzo",
+      "displayName": "Renzo the Champion Set",
+      "price": 1800,
+      "section": "FNCS",
+      "items": [
+        { "templateId": "AthenaCharacter:Character_InfernoFNCS", "quantity": 1 },
+        { "templateId": "AthenaBackpack:Backpack_FNCSShield_S32", "quantity": 1 }
+      ]
+    },
+    {
+      "id": "bundle.fncs_drake",
+      "displayName": "Champion Drake Set",
+      "price": 1800,
+      "section": "FNCS",
+      "items": [
+        { "templateId": "AthenaCharacter:Character_MallardVantageFNCS", "quantity": 1 },
+        { "templateId": "AthenaItemWrap:Wrap_Comp32", "quantity": 1 }
+      ]
+    },
+    {
+      "id": "bundle.fncs_kor",
+      "displayName": "Champion Kor Set",
+      "price": 1800,
+      "section": "FNCS",
+      "items": [
+        { "templateId": "AthenaCharacter:Character_MoralKoreFNCS", "quantity": 1 },
+        { "templateId": "AthenaPickaxe:Pickaxe_MoralKoreFNCS", "quantity": 1 },
+        { "templateId": "AthenaItemWrap:Wrap_MoralKoreFNCS", "quantity": 1 }
+      ]
+    }
+  ],
+
+  "_extraOffers": "Classic skins Ch1-Ch5 + Remix injected into BRWeeklyStorefront. Add more by extending this list — Fortnite-API.com /cosmetics/br endpoint has all template IDs.",
+  "extraOffers": [
+
+    { "id": "fncs.outfit.kuno", "templateId": "AthenaCharacter:Character_BandageNinjaFNCS", "price": 1500, "section": "FNCS", "displayName": "Champion Kuno" },
+    { "id": "fncs.outfit.stashd", "templateId": "AthenaCharacter:Character_BestDressedFNCS", "price": 1500, "section": "FNCS", "displayName": "Champion Stash'd" },
+    { "id": "fncs.outfit.sparkplug", "templateId": "AthenaCharacter:Character_GarbageFNCS", "price": 1500, "section": "FNCS", "displayName": "Champion Sparkplug" },
+    { "id": "fncs.outfit.kyra", "templateId": "AthenaCharacter:Character_GreenJacketFNCS", "price": 1500, "section": "FNCS", "displayName": "Champion Kyra" },
+    { "id": "fncs.outfit.renegade", "templateId": "AthenaCharacter:Character_HeadhunterStarFNCS", "price": 1500, "section": "FNCS", "displayName": "FNCS Renegade" },
+    { "id": "fncs.outfit.aces", "templateId": "AthenaCharacter:Character_HeistFNCS", "price": 1500, "section": "FNCS", "displayName": "Aces Wild Card" },
+    { "id": "fncs.outfit.siren", "templateId": "AthenaCharacter:Character_HitmanFNCS", "price": 1500, "section": "FNCS", "displayName": "Champion Siren" },
+    { "id": "fncs.outfit.renzo", "templateId": "AthenaCharacter:Character_InfernoFNCS", "price": 1500, "section": "FNCS", "displayName": "Renzo the Champion" },
+    { "id": "fncs.outfit.jonesy", "templateId": "AthenaCharacter:Character_JonesyOrangeFNCS", "price": 1500, "section": "FNCS", "displayName": "Championship Jonesy" },
+    { "id": "fncs.outfit.drake", "templateId": "AthenaCharacter:Character_MallardVantageFNCS", "price": 1500, "section": "FNCS", "displayName": "Champion Drake" },
+    { "id": "fncs.outfit.kor", "templateId": "AthenaCharacter:Character_MoralKoreFNCS", "price": 1500, "section": "FNCS", "displayName": "Champion Kor" },
+    { "id": "fncs.outfit.surfwitch", "templateId": "AthenaCharacter:Character_PunkDevilSummerFNCS", "price": 1500, "section": "FNCS", "displayName": "Champion Surf Witch" },
+    { "id": "fncs.outfit.recon", "templateId": "AthenaCharacter:Character_ReconExpert_FNCS", "price": 1500, "section": "FNCS", "displayName": "Recon Champion" },
+    { "id": "fncs.outfit.crystal", "templateId": "AthenaCharacter:Character_RowdyDevilFNCS", "price": 1500, "section": "FNCS", "displayName": "Champion Crystal" },
+    { "id": "fncs.outfit.cosmic", "templateId": "AthenaCharacter:Character_StarWalkerFNCS", "price": 1500, "section": "FNCS", "displayName": "Cosmic Infinity" },
+    { "id": "fncs.outfit.aura", "templateId": "AthenaCharacter:Character_TreasureHunterFashionsFNCS", "price": 1500, "section": "FNCS", "displayName": "Championship Aura" },
+    { "id": "fncs.outfit.pj", "templateId": "AthenaCharacter:Character_WaywardRebelFNCS", "price": 1500, "section": "FNCS", "displayName": "Champion PJ" },
+    { "id": "fncs.outfit.chaos", "templateId": "AthenaCharacter:Character_WickedMindFNCS", "price": 1500, "section": "FNCS", "displayName": "Chaos Champion" },
+    { "id": "fncs.outfit.champion", "templateId": "AthenaCharacter:CID_A_106_Athena_Commando_F_FuturePinkGoal", "price": 1500, "section": "FNCS", "displayName": "The Champion" },
+
+    { "id": "fncs.pickaxe.axe3", "templateId": "AthenaPickaxe:Pickaxe_FNCSChampion", "price": 800, "section": "FNCS", "displayName": "The Axe of Champions 3.0" },
+    { "id": "fncs.pickaxe.s32", "templateId": "AthenaPickaxe:Pickaxe_FNCS_S32", "price": 800, "section": "FNCS", "displayName": "Blade of Champions" },
+    { "id": "fncs.pickaxe.axe1", "templateId": "AthenaPickaxe:Pickaxe_ID_376_FNCS", "price": 800, "section": "FNCS", "displayName": "The Axe of Champions" },
+    { "id": "fncs.pickaxe.axe2", "templateId": "AthenaPickaxe:Pickaxe_ID_804_FNCSS20Male", "price": 800, "section": "FNCS", "displayName": "The Axe of Champions 2.0" },
+    { "id": "fncs.pickaxe.rain", "templateId": "AthenaPickaxe:Pickaxe_RainFNCS", "price": 800, "section": "FNCS", "displayName": "FNCS Blade" },
+    { "id": "fncs.pickaxe.starwand", "templateId": "AthenaPickaxe:Pickaxe_StarWandFNCS", "price": 800, "section": "FNCS", "displayName": "FNCS Star Wand" },
+
+    { "id": "fncs.glider.shark", "templateId": "AthenaGlider:Glider_Shark_FNCS", "price": 800, "section": "FNCS", "displayName": "Champion Sail Shark" },
+    { "id": "fncs.glider.longboard", "templateId": "AthenaGlider:Glider_PilonFNCS", "price": 800, "section": "FNCS", "displayName": "FNCS Longboard" },
+
+    { "id": "fncs.wrap.green", "templateId": "AthenaItemWrap:Wrap_Comp24", "price": 300, "section": "FNCS", "displayName": "FNCS Green" },
+    { "id": "fncs.wrap.gameday", "templateId": "AthenaItemWrap:Wrap_Comp29", "price": 300, "section": "FNCS", "displayName": "FNCS Game Day" },
+    { "id": "fncs.wrap.elite", "templateId": "AthenaItemWrap:Wrap_Comp30", "price": 300, "section": "FNCS", "displayName": "FNCS Elite" },
+    { "id": "fncs.wrap.gold", "templateId": "AthenaItemWrap:Wrap_Comp31", "price": 300, "section": "FNCS", "displayName": "Champion's Gold" },
+    { "id": "fncs.wrap.wild", "templateId": "AthenaItemWrap:Wrap_Comp33", "price": 300, "section": "FNCS", "displayName": "FNCS Wild" },
+
+    { "id": "fncs.emote.winner", "templateId": "AthenaDance:EID_Bestow", "price": 500, "section": "FNCS", "displayName": "Winner!" },
+    { "id": "fncs.emote.celebration", "templateId": "AthenaDance:EID_TrophyCelebrationFNCS", "price": 500, "section": "FNCS", "displayName": "Champion's Celebration" },
+    { "id": "fncs.emote.victorious", "templateId": "AthenaDance:EID_Victorious", "price": 500, "section": "FNCS", "displayName": "Victory Trophy" }
+  ],
+
+  "_hideOfferIds": "hideOfferIds removes any catalog entry whose offerId matches. Use to take items out of the shop.",
+  "hideOfferIds": [],
+
+  "_hideSectionIds": "hideSectionIds removes every entry whose AnalyticOfferGroupId matches. Use to hide entire shopv3 sections (collabs, jam tracks, etc.).",
+  "hideSectionIds": [
+    "IronSpider",
+    "Deadpool&Wolverine",
+    "Marvel",
+    "Ragnarok",
+    "ArianaGrande",
+    "Karol G",
+    "KarolG"
+  ],
+
+  "_priceOverrides": "priceOverrides changes the price of any offer by offerId. {offerId: newPrice}.",
+  "priceOverrides": {}
+}

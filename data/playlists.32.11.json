@@ -1,0 +1,38 @@
+{
+  "version": "32.11",
+  "defaultPlaylist": "playlist_quail",
+  "playlists": [
+    {
+      "mnemonic": "playlist_quail",
+      "title": "Battle Royale - Remix",
+      "enabled": true,
+      "ranked": false,
+      "maxSquadSize": 4,
+      "tags": ["br", "remix", "core"]
+    },
+    {
+      "mnemonic": "playlist_defaultsolo",
+      "title": "Battle Royale Solo",
+      "enabled": true,
+      "ranked": false,
+      "maxSquadSize": 1,
+      "tags": ["br", "solo"]
+    },
+    {
+      "mnemonic": "playlist_defaultduo",
+      "title": "Battle Royale Duo",
+      "enabled": true,
+      "ranked": false,
+      "maxSquadSize": 2,
+      "tags": ["br", "duo"]
+    },
+    {
+      "mnemonic": "playlist_trios",
+      "title": "Battle Royale Trios",
+      "enabled": true,
+      "ranked": false,
+      "maxSquadSize": 3,
+      "tags": ["br", "trios"]
+    }
+  ]
+}
